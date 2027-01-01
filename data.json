@@ -1,22 +1,22 @@
 {
   "version": "4.0",
-  "lastSession": "west",
-  "updatedAt": "2027-01-01T01:31:30.893617+00:00",
+  "lastSession": "asia",
+  "updatedAt": "2027-01-01T16:53:10.642845+00:00",
   "fxRates": {
     "EUR": 1.0,
-    "USD": 1.0597,
-    "JPY": 171.545,
-    "KRW": 1412.1899
+    "USD": 1.0552,
+    "JPY": 171.786,
+    "KRW": 1398.0
   },
   "count": 202,
   "briefings": {
     "asia": {
       "title": "Briefing Asie (Matin)",
-      "updatedAt": "2026-12-31T16:40:13.948270+00:00",
+      "updatedAt": "2027-01-01T16:53:10.642845+00:00",
       "engine": "Algo Python",
       "headline": "12 opportunités saines (+64.1 % moy.) sur KR, JP",
       "sections": {
-        "macro": "Nikkei 225 (+0.50 %, tendance baissière), KOSPI (-1.16 %, tendance baissière), Future Nikkei 225 (-0.73 %, tendance baissière), Or (Gold) (+1.36 %, tendance baissière). Côté changes : EUR/JPY à 171.926, EUR/KRW à 1402.4.",
+        "macro": "Nikkei 225 (+0.50 %, tendance baissière), KOSPI (-1.16 %, tendance baissière), Future Nikkei 225 (-0.86 %, tendance baissière), Or (Gold) (+1.79 %, tendance baissière). Côté changes : EUR/JPY à 171.786, EUR/KRW à 1398.0.",
         "sectors": "12 valeurs remplissent les critères Valoris (potentiel moyen +64.1 %, santé 3.77/5). Secteurs moteurs : Technologie (5 titres, +79.3 % moy.), Télécoms & Médias (3 titres, +62.8 % moy.), Finance (3 titres, +48.4 % moy.).",
         "opportunities": "Meilleurs couples décote/qualité : SamsungElec (+156.0 %, santé 4.74/5, RSI 43.0) · SK hynix (+138.3 %, santé 4.6/5, RSI 42.7) · Kakao (+84.0 %, santé 3.61/5, RSI 54.8).",
         "vigilance": "11 piège(s) de valeur filtré(s) ; indices sous mm200 : nikkei 225, kospi."
@@ -45,7 +45,7 @@
       "price": 176100.0,
       "fairValue": 450814.44,
       "upside": 156.0,
-      "marketCapB": 817.71,
+      "marketCapB": 820.28,
       "healthScore": 4.74,
       "healthLabel": "Excellent",
       "scores": {
@@ -92,7 +92,7 @@
       "dividendYield": 10.45,
       "payoutRatio": 18.5,
       "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "sparkline": [
         268500.0,
         268500.0,
@@ -115,7 +115,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 5.1
+      "upsideDelta5d": 9.1
     },
     {
       "ticker": "STLAP.PA",
@@ -199,7 +199,7 @@
       "price": 1124000.0,
       "fairValue": 2678819.0,
       "upside": 138.3,
-      "marketCapB": 565.18,
+      "marketCapB": 566.96,
       "healthScore": 4.6,
       "healthLabel": "Excellent",
       "scores": {
@@ -221,15 +221,15 @@
         "macdSignal": -15611.349,
         "macdHist": -5583.356,
         "ema50": 1256898.19,
-        "sma200": 1539739.27,
+        "sma200": 1539739.26,
         "distEma50": -10.6,
         "distSma200": -27.0,
-        "low52w": 637214.25,
+        "low52w": 637214.31,
         "high52w": 2862937.5,
         "pos52w": 21.9,
-        "fib382": 2012711.22,
-        "fib500": 1750075.88,
-        "fib618": 1487440.53,
+        "fib382": 2012711.24,
+        "fib500": 1750075.91,
+        "fib618": 1487440.57,
         "signal": "Couteau qui tombe",
         "signalTone": "red"
       },
@@ -238,7 +238,7 @@
       "dividendYield": 2.01,
       "payoutRatio": 1.1,
       "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "sparkline": [
         1742267.75,
         1690274.38,
@@ -261,7 +261,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 7.2
+      "upsideDelta5d": 7.4
     },
     {
       "ticker": "034730.KS",
@@ -272,7 +272,7 @@
       "price": 520000.0,
       "fairValue": 1061237.58,
       "upside": 104.1,
-      "marketCapB": 20.25,
+      "marketCapB": 20.31,
       "healthScore": 3.48,
       "healthLabel": "Bon",
       "scores": {
@@ -319,7 +319,7 @@
       "dividendYield": 1.54,
       "payoutRatio": 3.3,
       "earningsDate": "2027-03-16",
-      "daysToEarnings": 75,
+      "daysToEarnings": 74,
       "sparkline": [
         588000.0,
         580000.0,
@@ -342,7 +342,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 5.7
+      "upsideDelta5d": 4.2
     },
     {
       "ticker": "CRM",
@@ -515,7 +515,7 @@
       "price": 31600.0,
       "fairValue": 58144.1,
       "upside": 84.0,
-      "marketCapB": 9.86,
+      "marketCapB": 9.89,
       "healthScore": 3.61,
       "healthLabel": "Très bon",
       "scores": {
@@ -562,7 +562,7 @@
       "dividendYield": 0.24,
       "payoutRatio": 6.1,
       "earningsDate": "2027-02-11",
-      "daysToEarnings": 42,
+      "daysToEarnings": 41,
       "sparkline": [
         33550.0,
         33050.0,
@@ -585,7 +585,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -5.3
+      "upsideDelta5d": -4.0
     },
     {
       "ticker": "005490.KS",
@@ -596,15 +596,15 @@
       "price": 292500.0,
       "fairValue": 535825.48,
       "upside": 83.2,
-      "marketCapB": 15.77,
-      "healthScore": 2.56,
+      "marketCapB": 15.82,
+      "healthScore": 2.58,
       "healthLabel": "Bon",
       "scores": {
         "growth": 2.4,
         "profitability": 1.0,
         "cashflow": 1.0,
         "balanceSheet": 3.9,
-        "valuation": 4.5
+        "valuation": 4.6
       },
       "models": {
         "dcf": null,
@@ -635,7 +635,7 @@
       "dividendYield": 2.74,
       "payoutRatio": 56.8,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         303537.22,
         305025.16,
@@ -658,7 +658,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": -7.5
+      "upsideDelta5d": -7.2
     },
     {
       "ticker": "017670.KS",
@@ -669,7 +669,7 @@
       "price": 74500.0,
       "fairValue": 135949.71,
       "upside": 82.5,
-      "marketCapB": 11.32,
+      "marketCapB": 11.35,
       "healthScore": 3.62,
       "healthLabel": "Très bon",
       "scores": {
@@ -716,7 +716,7 @@
       "dividendYield": 4.46,
       "payoutRatio": 27.2,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         84498.48,
         86275.32,
@@ -739,7 +739,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.2
+      "upsideDelta5d": 4.0
     },
     {
       "ticker": "009150.KS",
@@ -750,7 +750,7 @@
       "price": 888000.0,
       "fairValue": 1503512.93,
       "upside": 69.3,
-      "marketCapB": 47.84,
+      "marketCapB": 47.99,
       "healthScore": 3.09,
       "healthLabel": "Bon",
       "scores": {
@@ -789,7 +789,7 @@
       "dividendYield": 0.26,
       "payoutRatio": 14.1,
       "earningsDate": "2027-01-21",
-      "daysToEarnings": 21,
+      "daysToEarnings": 20,
       "sparkline": [
         1513000.0,
         1604000.0,
@@ -812,7 +812,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 6.8
+      "upsideDelta5d": 9.7
     },
     {
       "ticker": "ADBE",
@@ -1204,7 +1204,7 @@
       "price": 752000.0,
       "fairValue": 1235951.43,
       "upside": 64.4,
-      "marketCapB": 27.47,
+      "marketCapB": 27.55,
       "healthScore": 2.3,
       "healthLabel": "Passable",
       "scores": {
@@ -1243,7 +1243,7 @@
       "dividendYield": 0.93,
       "payoutRatio": 24.5,
       "earningsDate": "2027-02-12",
-      "daysToEarnings": 43,
+      "daysToEarnings": 42,
       "sparkline": [
         1007000.0,
         972000.0,
@@ -1263,10 +1263,10 @@
         752000.0
       ],
       "chg3m": -25.3,
-      "analystConsensus": "Achat fort",
+      "analystConsensus": "Conserver",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 0.0
+      "upsideDelta5d": -0.3
     },
     {
       "ticker": "MU",
@@ -2063,7 +2063,7 @@
       "price": 142400.0,
       "fairValue": 215000.0,
       "upside": 51.0,
-      "marketCapB": 35.25,
+      "marketCapB": 35.36,
       "healthScore": 3.46,
       "healthLabel": "Bon",
       "scores": {
@@ -2089,10 +2089,10 @@
         "distEma50": -4.6,
         "distSma200": -9.6,
         "low52w": 119500.84,
-        "high52w": 183526.73,
+        "high52w": 183526.72,
         "pos52w": 35.8,
-        "fib382": 159068.84,
-        "fib500": 151513.79,
+        "fib382": 159068.83,
+        "fib500": 151513.78,
         "fib618": 143958.73,
         "signal": "Neutre",
         "signalTone": "blue"
@@ -2102,7 +2102,7 @@
       "dividendYield": 3.56,
       "payoutRatio": 27.9,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         167509.95,
         167212.25,
@@ -2125,7 +2125,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.3
+      "upsideDelta5d": 1.2
     },
     {
       "ticker": "055550.KS",
@@ -2136,7 +2136,7 @@
       "price": 86500.0,
       "fairValue": 130213.63,
       "upside": 50.5,
-      "marketCapB": 28.55,
+      "marketCapB": 28.64,
       "healthScore": 3.55,
       "healthLabel": "Très bon",
       "scores": {
@@ -2175,7 +2175,7 @@
       "dividendYield": 3.58,
       "payoutRatio": 25.8,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         105223.73,
         102446.85,
@@ -2198,7 +2198,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.4
+      "upsideDelta5d": -0.9
     },
     {
       "ticker": "VK.PA",
@@ -2290,7 +2290,7 @@
       "price": 317500.0,
       "fairValue": 474200.77,
       "upside": 49.4,
-      "marketCapB": 59.49,
+      "marketCapB": 59.67,
       "healthScore": 1.84,
       "healthLabel": "Faible",
       "scores": {
@@ -2329,7 +2329,7 @@
       "dividendYield": 3.15,
       "payoutRatio": 34.7,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         341669.88,
         332756.75,
@@ -2349,10 +2349,10 @@
         317500.0
       ],
       "chg3m": -7.1,
-      "analystConsensus": "Achat",
+      "analystConsensus": "Conserver",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": -0.1
+      "upsideDelta5d": 4.4
     },
     {
       "ticker": "AMAT",
@@ -2444,7 +2444,7 @@
       "price": 47000.0,
       "fairValue": 69570.84,
       "upside": 48.0,
-      "marketCapB": 7.93,
+      "marketCapB": 7.96,
       "healthScore": 2.44,
       "healthLabel": "Passable",
       "scores": {
@@ -2491,7 +2491,7 @@
       "dividendYield": 5.11,
       "payoutRatio": 47.3,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         51613.35,
         50626.48,
@@ -2514,7 +2514,7 @@
       "analystConsensus": "Achat",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 0.9
+      "upsideDelta5d": 2.0
     },
     {
       "ticker": "6758.T",
@@ -2525,7 +2525,7 @@
       "price": 4284.0,
       "fairValue": 6274.91,
       "upside": 46.5,
-      "marketCapB": 144.98,
+      "marketCapB": 145.1,
       "healthScore": 3.7,
       "healthLabel": "Très bon",
       "scores": {
@@ -2572,7 +2572,7 @@
       "dividendYield": 0.82,
       "payoutRatio": 14.2,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         3759.0,
         3768.0,
@@ -2595,7 +2595,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.2
+      "upsideDelta5d": -0.6
     },
     {
       "ticker": "086790.KS",
@@ -2606,7 +2606,7 @@
       "price": 113800.0,
       "fairValue": 163369.56,
       "upside": 43.6,
-      "marketCapB": 21.67,
+      "marketCapB": 21.74,
       "healthScore": 3.7,
       "healthLabel": "Très bon",
       "scores": {
@@ -2645,7 +2645,7 @@
       "dividendYield": 4.25,
       "payoutRatio": 30.5,
       "earningsDate": "2027-01-29",
-      "daysToEarnings": 29,
+      "daysToEarnings": 28,
       "sparkline": [
         128746.27,
         127656.88,
@@ -2668,7 +2668,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.2
+      "upsideDelta5d": -0.2
     },
     {
       "ticker": "NFLX",
@@ -3003,7 +3003,7 @@
       "price": 3541.0,
       "fairValue": 4924.54,
       "upside": 39.1,
-      "marketCapB": 69.24,
+      "marketCapB": 69.29,
       "healthScore": 3.39,
       "healthLabel": "Bon",
       "scores": {
@@ -3050,7 +3050,7 @@
       "dividendYield": 0.85,
       "payoutRatio": 29.5,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         3839.0,
         3787.0,
@@ -3073,7 +3073,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.4
+      "upsideDelta5d": -2.8
     },
     {
       "ticker": "UNH",
@@ -3319,7 +3319,7 @@
       "price": 270000.0,
       "fairValue": 369705.88,
       "upside": 36.9,
-      "marketCapB": 34.57,
+      "marketCapB": 34.68,
       "healthScore": 3.27,
       "healthLabel": "Bon",
       "scores": {
@@ -3358,7 +3358,7 @@
       "dividendYield": 1.96,
       "payoutRatio": 33.1,
       "earningsDate": "2027-02-19",
-      "daysToEarnings": 50,
+      "daysToEarnings": 49,
       "sparkline": [
         282000.0,
         281000.0,
@@ -3381,7 +3381,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 5.1
+      "upsideDelta5d": 3.9
     },
     {
       "ticker": "GLE.PA",
@@ -3789,7 +3789,7 @@
       "price": 299000.0,
       "fairValue": 400108.78,
       "upside": 33.8,
-      "marketCapB": 34.89,
+      "marketCapB": 35.0,
       "healthScore": 3.23,
       "healthLabel": "Bon",
       "scores": {
@@ -3836,7 +3836,7 @@
       "dividendYield": 0.94,
       "payoutRatio": 16.5,
       "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "sparkline": [
         341500.0,
         336000.0,
@@ -3856,10 +3856,10 @@
         299000.0
       ],
       "chg3m": -12.4,
-      "analystConsensus": "Achat fort",
+      "analystConsensus": "Conserver",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 9.4
+      "upsideDelta5d": 10.8
     },
     {
       "ticker": "8035.T",
@@ -3870,7 +3870,7 @@
       "price": 8136.0,
       "fairValue": 10815.52,
       "upside": 32.9,
-      "marketCapB": 106.81,
+      "marketCapB": 106.9,
       "healthScore": 4.6,
       "healthLabel": "Excellent",
       "scores": {
@@ -3917,7 +3917,7 @@
       "dividendYield": 1.91,
       "payoutRatio": 59.4,
       "earningsDate": "2027-02-05",
-      "daysToEarnings": 36,
+      "daysToEarnings": 35,
       "sparkline": [
         11815.0,
         12805.0,
@@ -3940,7 +3940,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.3
+      "upsideDelta5d": -1.2
     },
     {
       "ticker": "SGO.PA",
@@ -4502,7 +4502,7 @@
       "price": 462500.0,
       "fairValue": 593785.9,
       "upside": 28.4,
-      "marketCapB": 29.44,
+      "marketCapB": 29.53,
       "healthScore": 2.89,
       "healthLabel": "Bon",
       "scores": {
@@ -4549,7 +4549,7 @@
       "dividendYield": 1.41,
       "payoutRatio": 17.5,
       "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "sparkline": [
         367000.0,
         373500.0,
@@ -4572,7 +4572,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": -5.1
+      "upsideDelta5d": -0.5
     },
     {
       "ticker": "BAC",
@@ -5053,7 +5053,7 @@
       "price": 3067.0,
       "fairValue": 3805.45,
       "upside": 24.1,
-      "marketCapB": 32.5,
+      "marketCapB": 32.53,
       "healthScore": 3.71,
       "healthLabel": "Très bon",
       "scores": {
@@ -5092,7 +5092,7 @@
       "dividendYield": 3.26,
       "payoutRatio": 58.1,
       "earningsDate": "2027-01-29",
-      "daysToEarnings": 29,
+      "daysToEarnings": 28,
       "sparkline": [
         2800.0,
         2752.0,
@@ -5115,7 +5115,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": -1.3
+      "upsideDelta5d": 1.1
     },
     {
       "ticker": "9984.T",
@@ -5126,7 +5126,7 @@
       "price": 4387.0,
       "fairValue": 5439.79,
       "upside": 24.0,
-      "marketCapB": 145.43,
+      "marketCapB": 145.55,
       "healthScore": 2.31,
       "healthLabel": "Passable",
       "scores": {
@@ -5165,7 +5165,7 @@
       "dividendYield": 0.25,
       "payoutRatio": 4.9,
       "earningsDate": "2027-02-11",
-      "daysToEarnings": 42,
+      "daysToEarnings": 41,
       "sparkline": [
         6430.0,
         6295.0,
@@ -5188,7 +5188,7 @@
       "analystConsensus": "Achat",
       "valueTrap": true,
       "isNewEntry": false,
-      "upsideDelta5d": 3.0
+      "upsideDelta5d": 4.7
     },
     {
       "ticker": "066570.KS",
@@ -5199,7 +5199,7 @@
       "price": 168200.0,
       "fairValue": 206614.33,
       "upside": 22.8,
-      "marketCapB": 21.51,
+      "marketCapB": 21.58,
       "healthScore": 3.39,
       "healthLabel": "Bon",
       "scores": {
@@ -5232,12 +5232,12 @@
         "sma200": 174374.64,
         "distEma50": 5.3,
         "distSma200": -3.5,
-        "low52w": 87091.82,
+        "low52w": 87091.83,
         "high52w": 391419.94,
         "pos52w": 26.7,
         "fib382": 275166.6,
-        "fib500": 239255.88,
-        "fib618": 203345.16,
+        "fib500": 239255.89,
+        "fib618": 203345.17,
         "signal": "Rebond support",
         "signalTone": "green"
       },
@@ -5246,7 +5246,7 @@
       "dividendYield": 0.8,
       "payoutRatio": 18.3,
       "earningsDate": "2027-01-29",
-      "daysToEarnings": 29,
+      "daysToEarnings": 28,
       "sparkline": [
         212500.0,
         208000.0,
@@ -5266,10 +5266,10 @@
         168200.0
       ],
       "chg3m": -20.8,
-      "analystConsensus": "Achat",
+      "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.2
+      "upsideDelta5d": 6.6
     },
     {
       "ticker": "9433.T",
@@ -5280,7 +5280,7 @@
       "price": 2940.0,
       "fairValue": 3588.13,
       "upside": 22.0,
-      "marketCapB": 62.99,
+      "marketCapB": 63.04,
       "healthScore": 2.9,
       "healthLabel": "Bon",
       "scores": {
@@ -5327,7 +5327,7 @@
       "dividendYield": 2.86,
       "payoutRatio": 43.6,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         2928.0,
         2883.0,
@@ -5350,7 +5350,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -3.2
+      "upsideDelta5d": -2.4
     },
     {
       "ticker": "CBK.DE",
@@ -5434,7 +5434,7 @@
       "price": 473500.0,
       "fairValue": 567835.78,
       "upside": 19.9,
-      "marketCapB": 26.57,
+      "marketCapB": 26.65,
       "healthScore": 2.55,
       "healthLabel": "Bon",
       "scores": {
@@ -5481,7 +5481,7 @@
       "dividendYield": null,
       "payoutRatio": 0.0,
       "earningsDate": "2027-02-02",
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "sparkline": [
         515000.0,
         562000.0,
@@ -5504,7 +5504,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -10.5
+      "upsideDelta5d": -11.2
     },
     {
       "ticker": "ADP.PA",
@@ -5912,7 +5912,7 @@
       "price": 288000.0,
       "fairValue": 336636.9,
       "upside": 16.9,
-      "marketCapB": 16.07,
+      "marketCapB": 16.13,
       "healthScore": 2.33,
       "healthLabel": "Passable",
       "scores": {
@@ -5946,12 +5946,12 @@
         "signal": "Neutre",
         "signalTone": "blue"
       },
-      "pe": 14.1,
+      "pe": 15.1,
       "evEbitda": 11.9,
       "dividendYield": 0.69,
       "payoutRatio": 291.2,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         251000.0,
         277000.0,
@@ -5974,7 +5974,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -8.9
+      "upsideDelta5d": -9.5
     },
     {
       "ticker": "CVX",
@@ -6212,7 +6212,7 @@
       "price": 4966.0,
       "fairValue": 5676.99,
       "upside": 14.3,
-      "marketCapB": 81.15,
+      "marketCapB": 81.22,
       "healthScore": 2.6,
       "healthLabel": "Bon",
       "scores": {
@@ -6251,7 +6251,7 @@
       "dividendYield": 2.62,
       "payoutRatio": 37.5,
       "earningsDate": "2027-02-03",
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "sparkline": [
         4930.0,
         4962.0,
@@ -6274,7 +6274,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -0.7
+      "upsideDelta5d": -1.4
     },
     {
       "ticker": "TEP.PA",
@@ -6609,7 +6609,7 @@
       "price": 7078.0,
       "fairValue": 8017.07,
       "upside": 13.3,
-      "marketCapB": 65.77,
+      "marketCapB": 65.82,
       "healthScore": 3.24,
       "healthLabel": "Bon",
       "scores": {
@@ -6656,7 +6656,7 @@
       "dividendYield": 2.88,
       "payoutRatio": 9.1,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         5780.0,
         5719.0,
@@ -6679,7 +6679,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.4
+      "upsideDelta5d": 0.5
     },
     {
       "ticker": "8316.T",
@@ -6690,7 +6690,7 @@
       "price": 2999.0,
       "fairValue": 3395.69,
       "upside": 13.2,
-      "marketCapB": 131.95,
+      "marketCapB": 132.05,
       "healthScore": 3.01,
       "healthLabel": "Bon",
       "scores": {
@@ -6729,7 +6729,7 @@
       "dividendYield": 3.33,
       "payoutRatio": 41.3,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         3471.0,
         3429.0,
@@ -6752,7 +6752,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.9
+      "upsideDelta5d": -1.2
     },
     {
       "ticker": "MTX.DE",
@@ -7006,7 +7006,7 @@
       "price": 23510.0,
       "fairValue": 26001.35,
       "upside": 10.6,
-      "marketCapB": 38.04,
+      "marketCapB": 38.07,
       "healthScore": 3.66,
       "healthLabel": "Très bon",
       "scores": {
@@ -7053,7 +7053,7 @@
       "dividendYield": 1.57,
       "payoutRatio": 35.9,
       "earningsDate": "2027-02-03",
-      "daysToEarnings": 34,
+      "daysToEarnings": 33,
       "sparkline": [
         20925.0,
         20885.0,
@@ -7076,7 +7076,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.6
+      "upsideDelta5d": 0.8
     },
     {
       "ticker": "EOAN.DE",
@@ -7622,7 +7622,7 @@
       "price": 108700.0,
       "fairValue": 117821.18,
       "upside": 8.4,
-      "marketCapB": 30.26,
+      "marketCapB": 30.36,
       "healthScore": 2.96,
       "healthLabel": "Bon",
       "scores": {
@@ -7669,7 +7669,7 @@
       "dividendYield": 6.26,
       "payoutRatio": 38.1,
       "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
+      "daysToEarnings": 26,
       "sparkline": [
         112800.0,
         109600.0,
@@ -7692,7 +7692,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.7
+      "upsideDelta5d": 2.3
     },
     {
       "ticker": "UBI.PA",
@@ -7849,7 +7849,7 @@
       "price": 155100.0,
       "fairValue": 166238.21,
       "upside": 7.2,
-      "marketCapB": 17.3,
+      "marketCapB": 17.36,
       "healthScore": 2.93,
       "healthLabel": "Bon",
       "scores": {
@@ -7896,7 +7896,7 @@
       "dividendYield": 1.7,
       "payoutRatio": 23.4,
       "earningsDate": "2027-02-05",
-      "daysToEarnings": 36,
+      "daysToEarnings": 35,
       "sparkline": [
         193700.0,
         189000.0,
@@ -7919,7 +7919,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 1.3
+      "upsideDelta5d": 2.5
     },
     {
       "ticker": "7203.T",
@@ -7930,7 +7930,7 @@
       "price": 3627.0,
       "fairValue": 3882.52,
       "upside": 7.0,
-      "marketCapB": 247.52,
+      "marketCapB": 247.72,
       "healthScore": 2.08,
       "healthLabel": "Passable",
       "scores": {
@@ -7969,7 +7969,7 @@
       "dividendYield": 2.76,
       "payoutRatio": 29.0,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         2920.0,
         2930.5,
@@ -7992,7 +7992,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -0.7
+      "upsideDelta5d": -2.2
     },
     {
       "ticker": "RI.PA",
@@ -8473,6 +8473,87 @@
       "upsideDelta5d": -0.5
     },
     {
+      "ticker": "4063.T",
+      "name": "SHIN-ETSU CHEMICAL CO",
+      "market": "JP",
+      "currency": "¥",
+      "sector": "Matériaux",
+      "price": 5590.0,
+      "fairValue": 5754.3,
+      "upside": 2.9,
+      "marketCapB": 59.1,
+      "healthScore": 4.02,
+      "healthLabel": "Très bon",
+      "scores": {
+        "growth": 4.6,
+        "profitability": 4.3,
+        "cashflow": 3.0,
+        "balanceSheet": 5.0,
+        "valuation": 3.2
+      },
+      "models": {
+        "dcf": 4455.06,
+        "multiples": 5327.84,
+        "analysts": 7480.0
+      },
+      "dcfInputs": {
+        "fcfPerShare": 170.656,
+        "netCashPerShare": 744.0428,
+        "baseGrowthPct": 12.0,
+        "baseWaccPct": 9.5,
+        "suggestedWaccPct": 9.3,
+        "terminalGrowthPct": 2.5,
+        "beta": 1.05
+      },
+      "technicals": {
+        "rsi14": 48.6,
+        "macd": -48.881,
+        "macdSignal": -53.97,
+        "macdHist": 5.089,
+        "ema50": 5698.79,
+        "sma200": 6346.95,
+        "distEma50": -1.9,
+        "distSma200": -11.9,
+        "low52w": 4806.41,
+        "high52w": 7779.15,
+        "pos52w": 26.4,
+        "fib382": 6643.56,
+        "fib500": 6292.78,
+        "fib618": 5942.0,
+        "signal": "Rebond support",
+        "signalTone": "green"
+      },
+      "pe": 17.0,
+      "evEbitda": 9.7,
+      "dividendYield": 2.08,
+      "payoutRatio": 40.9,
+      "earningsDate": "2027-01-27",
+      "daysToEarnings": 26,
+      "sparkline": [
+        5945.0,
+        6321.0,
+        6072.0,
+        5966.0,
+        5783.0,
+        5966.0,
+        5312.0,
+        5791.0,
+        5535.0,
+        5492.0,
+        6068.0,
+        5707.0,
+        5456.0,
+        5638.0,
+        5512.0,
+        5590.0
+      ],
+      "chg3m": -6.0,
+      "analystConsensus": "Achat fort",
+      "valueTrap": false,
+      "isNewEntry": false,
+      "upsideDelta5d": 1.0
+    },
+    {
       "ticker": "8766.T",
       "name": "TOKIO MARINE HOLDINGS INC",
       "market": "JP",
@@ -8481,7 +8562,7 @@
       "price": 597.2,
       "fairValue": 613.27,
       "upside": 2.7,
-      "marketCapB": 97.01,
+      "marketCapB": 97.09,
       "healthScore": 3.23,
       "healthLabel": "Bon",
       "scores": {
@@ -8520,7 +8601,7 @@
       "dividendYield": 2.62,
       "payoutRatio": 83.8,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         537.5,
         522.3,
@@ -8779,87 +8860,6 @@
       "valueTrap": false,
       "isNewEntry": false,
       "upsideDelta5d": 1.1
-    },
-    {
-      "ticker": "4063.T",
-      "name": "SHIN-ETSU CHEMICAL CO",
-      "market": "JP",
-      "currency": "¥",
-      "sector": "Matériaux",
-      "price": 5590.0,
-      "fairValue": 5700.44,
-      "upside": 2.0,
-      "marketCapB": 59.05,
-      "healthScore": 3.99,
-      "healthLabel": "Très bon",
-      "scores": {
-        "growth": 4.6,
-        "profitability": 4.3,
-        "cashflow": 3.0,
-        "balanceSheet": 5.0,
-        "valuation": 3.0
-      },
-      "models": {
-        "dcf": 4455.06,
-        "multiples": 5166.27,
-        "analysts": 7480.0
-      },
-      "dcfInputs": {
-        "fcfPerShare": 170.656,
-        "netCashPerShare": 744.0428,
-        "baseGrowthPct": 12.0,
-        "baseWaccPct": 9.5,
-        "suggestedWaccPct": 9.3,
-        "terminalGrowthPct": 2.5,
-        "beta": 1.05
-      },
-      "technicals": {
-        "rsi14": 48.6,
-        "macd": -48.881,
-        "macdSignal": -53.97,
-        "macdHist": 5.089,
-        "ema50": 5698.79,
-        "sma200": 6346.95,
-        "distEma50": -1.9,
-        "distSma200": -11.9,
-        "low52w": 4806.41,
-        "high52w": 7779.15,
-        "pos52w": 26.4,
-        "fib382": 6643.56,
-        "fib500": 6292.78,
-        "fib618": 5942.0,
-        "signal": "Rebond support",
-        "signalTone": "green"
-      },
-      "pe": 17.0,
-      "evEbitda": 9.7,
-      "dividendYield": 2.08,
-      "payoutRatio": 40.9,
-      "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
-      "sparkline": [
-        5945.0,
-        6321.0,
-        6072.0,
-        5966.0,
-        5783.0,
-        5966.0,
-        5312.0,
-        5791.0,
-        5535.0,
-        5492.0,
-        6068.0,
-        5707.0,
-        5456.0,
-        5638.0,
-        5512.0,
-        5590.0
-      ],
-      "chg3m": -6.0,
-      "analystConsensus": "Achat fort",
-      "valueTrap": false,
-      "isNewEntry": false,
-      "upsideDelta5d": -0.1
     },
     {
       "ticker": "BEI.DE",
@@ -9186,7 +9186,7 @@
       "price": 15575.0,
       "fairValue": 15708.6,
       "upside": 0.9,
-      "marketCapB": 110.16,
+      "marketCapB": 110.25,
       "healthScore": 4.45,
       "healthLabel": "Très bon",
       "scores": {
@@ -9233,7 +9233,7 @@
       "dividendYield": 0.83,
       "payoutRatio": 26.8,
       "earningsDate": "2027-02-02",
-      "daysToEarnings": 33,
+      "daysToEarnings": 32,
       "sparkline": [
         16096.0,
         16298.0,
@@ -9256,7 +9256,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.6
+      "upsideDelta5d": -0.6
     },
     {
       "ticker": "DSY.PA",
@@ -9745,7 +9745,7 @@
       "price": 367000.0,
       "fairValue": 363597.58,
       "upside": -0.9,
-      "marketCapB": 61.24,
+      "marketCapB": 61.43,
       "healthScore": 1.96,
       "healthLabel": "Faible",
       "scores": {
@@ -9784,7 +9784,7 @@
       "dividendYield": null,
       "payoutRatio": 0.0,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         357000.0,
         391000.0,
@@ -9804,10 +9804,10 @@
         367000.0
       ],
       "chg3m": 2.8,
-      "analystConsensus": "Achat",
+      "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -3.8
+      "upsideDelta5d": -6.8
     },
     {
       "ticker": "LI.PA",
@@ -10134,7 +10134,7 @@
       "price": 1928.0,
       "fairValue": 1887.52,
       "upside": -2.1,
-      "marketCapB": 43.66,
+      "marketCapB": 43.69,
       "healthScore": 2.09,
       "healthLabel": "Passable",
       "scores": {
@@ -10181,7 +10181,7 @@
       "dividendYield": 3.63,
       "payoutRatio": 55.3,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         1682.0,
         1687.5,
@@ -10204,7 +10204,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.5
+      "upsideDelta5d": -2.9
     },
     {
       "ticker": "2914.T",
@@ -10215,7 +10215,7 @@
       "price": 6169.0,
       "fairValue": 6029.02,
       "upside": -2.3,
-      "marketCapB": 63.71,
+      "marketCapB": 63.76,
       "healthScore": 3.85,
       "healthLabel": "Très bon",
       "scores": {
@@ -10262,7 +10262,7 @@
       "dividendYield": 2.2,
       "payoutRatio": 77.9,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         6908.5,
         6859.06,
@@ -10285,7 +10285,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -3.0
+      "upsideDelta5d": -1.9
     },
     {
       "ticker": "6146.T",
@@ -10296,7 +10296,7 @@
       "price": 46500.0,
       "fairValue": 45399.81,
       "upside": -2.4,
-      "marketCapB": 29.35,
+      "marketCapB": 29.37,
       "healthScore": 4.32,
       "healthLabel": "Très bon",
       "scores": {
@@ -10343,7 +10343,7 @@
       "dividendYield": 1.21,
       "payoutRatio": 38.2,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         57450.0,
         65500.0,
@@ -10366,7 +10366,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -3.6
+      "upsideDelta5d": -2.1
     },
     {
       "ticker": "AM.PA",
@@ -10928,7 +10928,7 @@
       "price": 187.5,
       "fairValue": 178.51,
       "upside": -4.8,
-      "marketCapB": 87.88,
+      "marketCapB": 87.96,
       "healthScore": 2.71,
       "healthLabel": "Bon",
       "scores": {
@@ -10975,7 +10975,7 @@
       "dividendYield": 2.88,
       "payoutRatio": 46.6,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         171.6,
         170.1,
@@ -10998,7 +10998,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -4.4
+      "upsideDelta5d": -3.9
     },
     {
       "ticker": "4519.T",
@@ -11009,7 +11009,7 @@
       "price": 7101.0,
       "fairValue": 6746.8,
       "upside": -5.0,
-      "marketCapB": 67.97,
+      "marketCapB": 68.02,
       "healthScore": 4.4,
       "healthLabel": "Très bon",
       "scores": {
@@ -11056,7 +11056,7 @@
       "dividendYield": 1.86,
       "payoutRatio": 45.1,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         6168.52,
         6064.47,
@@ -11079,7 +11079,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 2.7
+      "upsideDelta5d": 3.2
     },
     {
       "ticker": "SW.PA",
@@ -11163,6 +11163,87 @@
       "upsideDelta5d": 1.4
     },
     {
+      "ticker": "6857.T",
+      "name": "ADVANTEST CORP",
+      "market": "JP",
+      "currency": "¥",
+      "sector": "Technologie",
+      "price": 27210.0,
+      "fairValue": 25600.45,
+      "upside": -5.9,
+      "marketCapB": 113.63,
+      "healthScore": 4.09,
+      "healthLabel": "Très bon",
+      "scores": {
+        "growth": 5.0,
+        "profitability": 5.0,
+        "cashflow": 3.9,
+        "balanceSheet": 5.0,
+        "valuation": 1.5
+      },
+      "models": {
+        "dcf": 12785.24,
+        "multiples": 20531.91,
+        "analysts": 43484.21
+      },
+      "dcfInputs": {
+        "fcfPerShare": 569.0663,
+        "netCashPerShare": 410.5655,
+        "baseGrowthPct": 12.0,
+        "baseWaccPct": 9.5,
+        "suggestedWaccPct": 10.8,
+        "terminalGrowthPct": 2.5,
+        "beta": 1.32
+      },
+      "technicals": {
+        "rsi14": 47.7,
+        "macd": -438.831,
+        "macdSignal": -537.267,
+        "macdHist": 98.437,
+        "ema50": 28917.58,
+        "sma200": 29596.26,
+        "distEma50": -5.9,
+        "distSma200": -8.1,
+        "low52w": 19579.83,
+        "high52w": 41850.0,
+        "pos52w": 34.3,
+        "fib382": 33342.8,
+        "fib500": 30714.92,
+        "fib618": 28087.03,
+        "signal": "Rebond support",
+        "signalTone": "green"
+      },
+      "pe": 114.5,
+      "evEbitda": 26.0,
+      "dividendYield": 0.36,
+      "payoutRatio": 10.0,
+      "earningsDate": "2027-01-27",
+      "daysToEarnings": 26,
+      "sparkline": [
+        34260.0,
+        41850.0,
+        40400.0,
+        34450.0,
+        31070.0,
+        34860.0,
+        28015.0,
+        29985.0,
+        27195.0,
+        23745.0,
+        28060.0,
+        27780.0,
+        26585.0,
+        29285.0,
+        27225.0,
+        27210.0
+      ],
+      "chg3m": -20.6,
+      "analystConsensus": "Achat fort",
+      "valueTrap": false,
+      "isNewEntry": false,
+      "upsideDelta5d": 0.3
+    },
+    {
       "ticker": "WLN.PA",
       "name": "WORLDLINE",
       "market": "FR",
@@ -11234,87 +11315,6 @@
       "valueTrap": false,
       "isNewEntry": false,
       "upsideDelta5d": -6.4
-    },
-    {
-      "ticker": "6857.T",
-      "name": "ADVANTEST CORP",
-      "market": "JP",
-      "currency": "¥",
-      "sector": "Technologie",
-      "price": 27210.0,
-      "fairValue": 25600.45,
-      "upside": -5.9,
-      "marketCapB": 113.54,
-      "healthScore": 4.09,
-      "healthLabel": "Très bon",
-      "scores": {
-        "growth": 5.0,
-        "profitability": 5.0,
-        "cashflow": 3.9,
-        "balanceSheet": 5.0,
-        "valuation": 1.5
-      },
-      "models": {
-        "dcf": 12785.24,
-        "multiples": 20531.91,
-        "analysts": 43484.21
-      },
-      "dcfInputs": {
-        "fcfPerShare": 569.0663,
-        "netCashPerShare": 410.5655,
-        "baseGrowthPct": 12.0,
-        "baseWaccPct": 9.5,
-        "suggestedWaccPct": 10.8,
-        "terminalGrowthPct": 2.5,
-        "beta": 1.32
-      },
-      "technicals": {
-        "rsi14": 47.7,
-        "macd": -438.831,
-        "macdSignal": -537.267,
-        "macdHist": 98.437,
-        "ema50": 28917.58,
-        "sma200": 29596.26,
-        "distEma50": -5.9,
-        "distSma200": -8.1,
-        "low52w": 19579.83,
-        "high52w": 41850.0,
-        "pos52w": 34.3,
-        "fib382": 33342.8,
-        "fib500": 30714.92,
-        "fib618": 28087.03,
-        "signal": "Rebond support",
-        "signalTone": "green"
-      },
-      "pe": 114.5,
-      "evEbitda": 26.0,
-      "dividendYield": 0.36,
-      "payoutRatio": 10.0,
-      "earningsDate": "2027-01-27",
-      "daysToEarnings": 27,
-      "sparkline": [
-        34260.0,
-        41850.0,
-        40400.0,
-        34450.0,
-        31070.0,
-        34860.0,
-        28015.0,
-        29985.0,
-        27195.0,
-        23745.0,
-        28060.0,
-        27780.0,
-        26585.0,
-        29285.0,
-        27225.0,
-        27210.0
-      ],
-      "chg3m": -20.6,
-      "analystConsensus": "Achat fort",
-      "valueTrap": false,
-      "isNewEntry": false,
-      "upsideDelta5d": -0.6
     },
     {
       "ticker": "SU.PA",
@@ -11479,7 +11479,7 @@
       "price": 2393.0,
       "fairValue": 2227.76,
       "upside": -6.9,
-      "marketCapB": 95.55,
+      "marketCapB": 95.63,
       "healthScore": 2.68,
       "healthLabel": "Bon",
       "scores": {
@@ -11526,7 +11526,7 @@
       "dividendYield": 1.84,
       "payoutRatio": 31.5,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         2207.5,
         2183.0,
@@ -11549,7 +11549,88 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.0
+      "upsideDelta5d": -0.6
+    },
+    {
+      "ticker": "068270.KS",
+      "name": "Celltrion",
+      "market": "KR",
+      "currency": "₩",
+      "sector": "Santé",
+      "price": 232500.0,
+      "fairValue": 214801.64,
+      "upside": -7.6,
+      "marketCapB": 37.84,
+      "healthScore": 2.79,
+      "healthLabel": "Bon",
+      "scores": {
+        "growth": 3.0,
+        "profitability": 4.0,
+        "cashflow": 1.8,
+        "balanceSheet": 3.2,
+        "valuation": 1.9
+      },
+      "models": {
+        "dcf": null,
+        "multiples": 143330.57,
+        "analysts": 286272.72
+      },
+      "dcfInputs": {
+        "fcfPerShare": 1371.0926,
+        "netCashPerShare": -11395.2925,
+        "baseGrowthPct": 1.0,
+        "baseWaccPct": 9.5,
+        "suggestedWaccPct": 9.0,
+        "terminalGrowthPct": 2.5,
+        "beta": 0.21
+      },
+      "technicals": {
+        "rsi14": 64.6,
+        "macd": 3079.976,
+        "macdSignal": 2285.743,
+        "macdHist": 794.233,
+        "ema50": 210586.28,
+        "sma200": 190920.45,
+        "distEma50": 10.4,
+        "distSma200": 21.8,
+        "low52w": 159400.0,
+        "high52w": 236666.67,
+        "pos52w": 94.6,
+        "fib382": 207150.8,
+        "fib500": 198033.34,
+        "fib618": 188915.87,
+        "signal": "Tendance haussière",
+        "signalTone": "green"
+      },
+      "pe": 29.2,
+      "evEbitda": 28.2,
+      "dividendYield": 0.31,
+      "payoutRatio": 12.3,
+      "earningsDate": "2027-02-04",
+      "daysToEarnings": 34,
+      "sparkline": [
+        177700.0,
+        183500.0,
+        179800.0,
+        197400.0,
+        188600.0,
+        192000.0,
+        211000.0,
+        209500.0,
+        207500.0,
+        209000.0,
+        221500.0,
+        218000.0,
+        217500.0,
+        213500.0,
+        216000.0,
+        232500.0
+      ],
+      "chg3m": 30.8,
+      "analystConsensus": "Conserver",
+      "valueTrap": false,
+      "isNewEntry": false,
+      "upsideDelta5d": -9.2
     },
     {
       "ticker": "AC.PA",
@@ -11623,87 +11704,6 @@
       "valueTrap": false,
       "isNewEntry": false,
       "upsideDelta5d": 1.3
-    },
-    {
-      "ticker": "068270.KS",
-      "name": "Celltrion",
-      "market": "KR",
-      "currency": "₩",
-      "sector": "Santé",
-      "price": 232500.0,
-      "fairValue": 214801.64,
-      "upside": -7.6,
-      "marketCapB": 37.72,
-      "healthScore": 2.79,
-      "healthLabel": "Bon",
-      "scores": {
-        "growth": 3.0,
-        "profitability": 4.0,
-        "cashflow": 1.8,
-        "balanceSheet": 3.2,
-        "valuation": 1.9
-      },
-      "models": {
-        "dcf": null,
-        "multiples": 143330.57,
-        "analysts": 286272.72
-      },
-      "dcfInputs": {
-        "fcfPerShare": 1371.0926,
-        "netCashPerShare": -11395.2925,
-        "baseGrowthPct": 1.0,
-        "baseWaccPct": 9.5,
-        "suggestedWaccPct": 9.0,
-        "terminalGrowthPct": 2.5,
-        "beta": 0.21
-      },
-      "technicals": {
-        "rsi14": 64.6,
-        "macd": 3079.976,
-        "macdSignal": 2285.743,
-        "macdHist": 794.233,
-        "ema50": 210586.28,
-        "sma200": 190920.45,
-        "distEma50": 10.4,
-        "distSma200": 21.8,
-        "low52w": 159400.0,
-        "high52w": 236666.67,
-        "pos52w": 94.6,
-        "fib382": 207150.8,
-        "fib500": 198033.34,
-        "fib618": 188915.87,
-        "signal": "Tendance haussière",
-        "signalTone": "green"
-      },
-      "pe": 29.2,
-      "evEbitda": 28.2,
-      "dividendYield": 0.31,
-      "payoutRatio": 12.3,
-      "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
-      "sparkline": [
-        177700.0,
-        183500.0,
-        179800.0,
-        197400.0,
-        188600.0,
-        192000.0,
-        211000.0,
-        209500.0,
-        207500.0,
-        209000.0,
-        221500.0,
-        218000.0,
-        217500.0,
-        213500.0,
-        216000.0,
-        232500.0
-      ],
-      "chg3m": 30.8,
-      "analystConsensus": "Conserver",
-      "valueTrap": false,
-      "isNewEntry": false,
-      "upsideDelta5d": -7.6
     },
     {
       "ticker": "BAS.DE",
@@ -11795,7 +11795,7 @@
       "price": 6275.0,
       "fairValue": 5738.9,
       "upside": -8.5,
-      "marketCapB": 33.66,
+      "marketCapB": 33.69,
       "healthScore": 4.11,
       "healthLabel": "Très bon",
       "scores": {
@@ -11842,7 +11842,7 @@
       "dividendYield": 2.04,
       "payoutRatio": 60.1,
       "earningsDate": "2027-01-25",
-      "daysToEarnings": 25,
+      "daysToEarnings": 24,
       "sparkline": [
         5943.0,
         6220.0,
@@ -11865,7 +11865,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.4
+      "upsideDelta5d": 0.8
     },
     {
       "ticker": "AMZN",
@@ -12192,7 +12192,7 @@
       "price": 24800.0,
       "fairValue": 22179.29,
       "upside": -10.6,
-      "marketCapB": 47.67,
+      "marketCapB": 47.71,
       "healthScore": 4.13,
       "healthLabel": "Très bon",
       "scores": {
@@ -12239,7 +12239,7 @@
       "dividendYield": 1.33,
       "payoutRatio": 39.3,
       "earningsDate": "2027-02-01",
-      "daysToEarnings": 32,
+      "daysToEarnings": 31,
       "sparkline": [
         23580.0,
         25300.0,
@@ -12262,7 +12262,7 @@
       "analystConsensus": "Achat fort",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": 0.4
+      "upsideDelta5d": 0.8
     },
     {
       "ticker": "ERF.PA",
@@ -12435,7 +12435,7 @@
       "price": 6008.0,
       "fairValue": 5325.41,
       "upside": -11.4,
-      "marketCapB": 154.69,
+      "marketCapB": 154.81,
       "healthScore": 3.2,
       "healthLabel": "Bon",
       "scores": {
@@ -12482,7 +12482,7 @@
       "dividendYield": 0.98,
       "payoutRatio": 35.5,
       "earningsDate": "2027-01-28",
-      "daysToEarnings": 28,
+      "daysToEarnings": 27,
       "sparkline": [
         5489.0,
         5660.0,
@@ -12505,7 +12505,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.4
+      "upsideDelta5d": -0.8
     },
     {
       "ticker": "KO",
@@ -12905,6 +12905,79 @@
       "upsideDelta5d": -0.8
     },
     {
+      "ticker": "8306.T",
+      "name": "MITSUBISHI UFJ FINANCIAL GROUP ",
+      "market": "JP",
+      "currency": "¥",
+      "sector": "Finance",
+      "price": 3100.0,
+      "fairValue": 2657.6,
+      "upside": -14.3,
+      "marketCapB": 202.88,
+      "healthScore": 3.08,
+      "healthLabel": "Bon",
+      "scores": {
+        "growth": 4.2,
+        "profitability": 4.2,
+        "cashflow": 3.0,
+        "balanceSheet": 3.0,
+        "valuation": 1.0
+      },
+      "models": {
+        "dcf": null,
+        "multiples": 1431.86,
+        "analysts": 3883.33
+      },
+      "dcfInputs": null,
+      "technicals": {
+        "rsi14": 47.4,
+        "macd": -51.31,
+        "macdSignal": -68.02,
+        "macdHist": 16.71,
+        "ema50": 3211.52,
+        "sma200": 3214.41,
+        "distEma50": -3.5,
+        "distSma200": -3.6,
+        "low52w": 2414.61,
+        "high52w": 3749.99,
+        "pos52w": 51.3,
+        "fib382": 3239.87,
+        "fib500": 3082.3,
+        "fib618": 2924.73,
+        "signal": "Neutre",
+        "signalTone": "blue"
+      },
+      "pe": 20.4,
+      "evEbitda": null,
+      "dividendYield": 3.35,
+      "payoutRatio": 40.6,
+      "earningsDate": "2027-02-04",
+      "daysToEarnings": 34,
+      "sparkline": [
+        3700.0,
+        3671.0,
+        3551.0,
+        3478.0,
+        3304.0,
+        3447.0,
+        3224.0,
+        3498.0,
+        3251.0,
+        3122.0,
+        3274.0,
+        3228.0,
+        3031.0,
+        2997.5,
+        3061.0,
+        3100.0
+      ],
+      "chg3m": -16.2,
+      "analystConsensus": "Achat",
+      "valueTrap": false,
+      "isNewEntry": false,
+      "upsideDelta5d": 0.1
+    },
+    {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway Inc. New",
       "market": "US",
@@ -12984,79 +13057,6 @@
       "valueTrap": false,
       "isNewEntry": false,
       "upsideDelta5d": 0.1
-    },
-    {
-      "ticker": "8306.T",
-      "name": "MITSUBISHI UFJ FINANCIAL GROUP ",
-      "market": "JP",
-      "currency": "¥",
-      "sector": "Finance",
-      "price": 3100.0,
-      "fairValue": 2657.6,
-      "upside": -14.3,
-      "marketCapB": 202.71,
-      "healthScore": 3.08,
-      "healthLabel": "Bon",
-      "scores": {
-        "growth": 4.2,
-        "profitability": 4.2,
-        "cashflow": 3.0,
-        "balanceSheet": 3.0,
-        "valuation": 1.0
-      },
-      "models": {
-        "dcf": null,
-        "multiples": 1431.86,
-        "analysts": 3883.33
-      },
-      "dcfInputs": null,
-      "technicals": {
-        "rsi14": 47.4,
-        "macd": -51.31,
-        "macdSignal": -68.02,
-        "macdHist": 16.71,
-        "ema50": 3211.52,
-        "sma200": 3214.41,
-        "distEma50": -3.5,
-        "distSma200": -3.6,
-        "low52w": 2414.61,
-        "high52w": 3749.99,
-        "pos52w": 51.3,
-        "fib382": 3239.87,
-        "fib500": 3082.3,
-        "fib618": 2924.73,
-        "signal": "Neutre",
-        "signalTone": "blue"
-      },
-      "pe": 20.4,
-      "evEbitda": null,
-      "dividendYield": 3.35,
-      "payoutRatio": 40.6,
-      "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
-      "sparkline": [
-        3700.0,
-        3671.0,
-        3551.0,
-        3478.0,
-        3304.0,
-        3447.0,
-        3224.0,
-        3498.0,
-        3251.0,
-        3122.0,
-        3274.0,
-        3228.0,
-        3031.0,
-        2997.5,
-        3061.0,
-        3100.0
-      ],
-      "chg3m": -16.2,
-      "analystConsensus": "Achat",
-      "valueTrap": false,
-      "isNewEntry": false,
-      "upsideDelta5d": -0.5
     },
     {
       "ticker": "IBM",
@@ -13302,6 +13302,79 @@
       "upsideDelta5d": 0.5
     },
     {
+      "ticker": "8411.T",
+      "name": "MIZUHO FINANCIAL GROUP",
+      "market": "JP",
+      "currency": "¥",
+      "sector": "Finance",
+      "price": 7630.0,
+      "fairValue": 6459.45,
+      "upside": -15.3,
+      "marketCapB": 107.04,
+      "healthScore": 3.24,
+      "healthLabel": "Bon",
+      "scores": {
+        "growth": 4.8,
+        "profitability": 4.4,
+        "cashflow": 3.0,
+        "balanceSheet": 3.0,
+        "valuation": 1.0
+      },
+      "models": {
+        "dcf": null,
+        "multiples": 3177.79,
+        "analysts": 9741.11
+      },
+      "dcfInputs": null,
+      "technicals": {
+        "rsi14": 51.0,
+        "macd": -52.208,
+        "macdSignal": -91.427,
+        "macdHist": 39.219,
+        "ema50": 7708.46,
+        "sma200": 7599.44,
+        "distEma50": -1.0,
+        "distSma200": 0.4,
+        "low52w": 5571.17,
+        "high52w": 8857.0,
+        "pos52w": 62.7,
+        "fib382": 7601.81,
+        "fib500": 7214.09,
+        "fib618": 6826.36,
+        "signal": "Neutre",
+        "signalTone": "blue"
+      },
+      "pe": 22.7,
+      "evEbitda": null,
+      "dividendYield": 2.62,
+      "payoutRatio": 29.0,
+      "earningsDate": "2027-02-02",
+      "daysToEarnings": 32,
+      "sparkline": [
+        8855.0,
+        8857.0,
+        8376.0,
+        8094.0,
+        7429.0,
+        7749.0,
+        7199.0,
+        8158.0,
+        7827.0,
+        7425.0,
+        8141.0,
+        7755.0,
+        7231.0,
+        7353.0,
+        7556.0,
+        7630.0
+      ],
+      "chg3m": -13.8,
+      "analystConsensus": "Achat",
+      "valueTrap": false,
+      "isNewEntry": false,
+      "upsideDelta5d": 0.4
+    },
+    {
       "ticker": "LR.PA",
       "name": "LEGRAND",
       "market": "FR",
@@ -13381,79 +13454,6 @@
       "valueTrap": false,
       "isNewEntry": false,
       "upsideDelta5d": 0.0
-    },
-    {
-      "ticker": "8411.T",
-      "name": "MIZUHO FINANCIAL GROUP",
-      "market": "JP",
-      "currency": "¥",
-      "sector": "Finance",
-      "price": 7630.0,
-      "fairValue": 6459.45,
-      "upside": -15.3,
-      "marketCapB": 106.96,
-      "healthScore": 3.24,
-      "healthLabel": "Bon",
-      "scores": {
-        "growth": 4.8,
-        "profitability": 4.4,
-        "cashflow": 3.0,
-        "balanceSheet": 3.0,
-        "valuation": 1.0
-      },
-      "models": {
-        "dcf": null,
-        "multiples": 3177.79,
-        "analysts": 9741.11
-      },
-      "dcfInputs": null,
-      "technicals": {
-        "rsi14": 51.0,
-        "macd": -52.208,
-        "macdSignal": -91.427,
-        "macdHist": 39.219,
-        "ema50": 7708.46,
-        "sma200": 7599.44,
-        "distEma50": -1.0,
-        "distSma200": 0.4,
-        "low52w": 5571.17,
-        "high52w": 8857.0,
-        "pos52w": 62.7,
-        "fib382": 7601.81,
-        "fib500": 7214.09,
-        "fib618": 6826.36,
-        "signal": "Neutre",
-        "signalTone": "blue"
-      },
-      "pe": 22.7,
-      "evEbitda": null,
-      "dividendYield": 2.62,
-      "payoutRatio": 29.0,
-      "earningsDate": "2027-02-02",
-      "daysToEarnings": 33,
-      "sparkline": [
-        8855.0,
-        8857.0,
-        8376.0,
-        8094.0,
-        7429.0,
-        7749.0,
-        7199.0,
-        8158.0,
-        7827.0,
-        7425.0,
-        8141.0,
-        7755.0,
-        7231.0,
-        7353.0,
-        7556.0,
-        7630.0
-      ],
-      "chg3m": -13.8,
-      "analystConsensus": "Achat",
-      "valueTrap": false,
-      "isNewEntry": false,
-      "upsideDelta5d": -0.4
     },
     {
       "ticker": "WMT",
@@ -14347,7 +14347,7 @@
       "price": 5283.0,
       "fairValue": 3982.86,
       "upside": -24.6,
-      "marketCapB": 112.38,
+      "marketCapB": 112.47,
       "healthScore": 2.69,
       "healthLabel": "Bon",
       "scores": {
@@ -14394,7 +14394,7 @@
       "dividendYield": 2.39,
       "payoutRatio": 40.8,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         4769.0,
         4713.0,
@@ -14417,7 +14417,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.6
+      "upsideDelta5d": -2.1
     },
     {
       "ticker": "SHL.DE",
@@ -14590,7 +14590,7 @@
       "price": 76500.0,
       "fairValue": 56725.78,
       "upside": -25.8,
-      "marketCapB": 136.55,
+      "marketCapB": 136.66,
       "healthScore": 3.79,
       "healthLabel": "Très bon",
       "scores": {
@@ -14637,7 +14637,7 @@
       "dividendYield": 1.18,
       "payoutRatio": 48.1,
       "earningsDate": "2027-01-14",
-      "daysToEarnings": 14,
+      "daysToEarnings": 13,
       "sparkline": [
         70860.0,
         75590.0,
@@ -14660,7 +14660,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -0.2
+      "upsideDelta5d": -0.4
     },
     {
       "ticker": "TXN",
@@ -14906,7 +14906,7 @@
       "price": 16650.0,
       "fairValue": 12076.19,
       "upside": -27.5,
-      "marketCapB": 134.41,
+      "marketCapB": 134.52,
       "healthScore": 3.9,
       "healthLabel": "Très bon",
       "scores": {
@@ -14953,7 +14953,7 @@
       "dividendYield": 0.16,
       "payoutRatio": 5.4,
       "earningsDate": "2027-02-10",
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "sparkline": [
         16795.0,
         16975.0,
@@ -14976,7 +14976,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -1.1
+      "upsideDelta5d": -1.6
     },
     {
       "ticker": "V",
@@ -15230,7 +15230,7 @@
       "price": 1591000.0,
       "fairValue": 1091151.23,
       "upside": -31.4,
-      "marketCapB": 55.03,
+      "marketCapB": 55.21,
       "healthScore": 3.62,
       "healthLabel": "Très bon",
       "scores": {
@@ -15277,7 +15277,7 @@
       "dividendYield": null,
       "payoutRatio": 0.0,
       "earningsDate": "2027-01-20",
-      "daysToEarnings": 20,
+      "daysToEarnings": 19,
       "sparkline": [
         1381619.88,
         1277000.0,
@@ -15300,7 +15300,7 @@
       "analystConsensus": "Conserver",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -7.5
+      "upsideDelta5d": -8.1
     },
     {
       "ticker": "OR.PA",
@@ -15878,7 +15878,7 @@
       "price": 9707.0,
       "fairValue": 5810.83,
       "upside": -40.1,
-      "marketCapB": 65.09,
+      "marketCapB": 65.15,
       "healthScore": 2.59,
       "healthLabel": "Bon",
       "scores": {
@@ -15925,7 +15925,7 @@
       "dividendYield": 2.61,
       "payoutRatio": 65.7,
       "earningsDate": "2027-02-04",
-      "daysToEarnings": 35,
+      "daysToEarnings": 34,
       "sparkline": [
         7944.0,
         7815.0,
@@ -15948,7 +15948,7 @@
       "analystConsensus": "Achat",
       "valueTrap": false,
       "isNewEntry": false,
-      "upsideDelta5d": -2.8
+      "upsideDelta5d": -2.2
     }
   ],
   "macro": [
@@ -16142,7 +16142,7 @@
       "chg1d": 0.5,
       "chg1w": 1.44,
       "chg1m": 1.17,
-      "chgYtd": 17.8,
+      "chgYtd": null,
       "low52w": 50339.48,
       "high52w": 72366.34,
       "pos52w": 48.7,
@@ -16178,7 +16178,7 @@
       "chg1d": -1.16,
       "chg1w": 0.08,
       "chg1m": -0.83,
-      "chgYtd": 20.14,
+      "chgYtd": null,
       "low52w": 4214.17,
       "high52w": 9114.55,
       "pos52w": 19.7,
@@ -16210,16 +16210,16 @@
       "category": "Futures",
       "region": "États-Unis",
       "unit": "pts",
-      "price": 7306.0,
-      "chg1d": -1.16,
-      "chg1w": -1.82,
-      "chg1m": -1.47,
+      "price": 7315.5,
+      "chg1d": -1.03,
+      "chg1w": -1.69,
+      "chg1m": -1.35,
       "chgYtd": null,
       "low52w": 6388.25,
       "high52w": 7874.0,
-      "pos52w": 61.8,
-      "sma200": 7435.06,
-      "distSma200": -1.74,
+      "pos52w": 62.4,
+      "sma200": 7435.11,
+      "distSma200": -1.61,
       "trend": "Baissière",
       "sparkline": [
         7777.25,
@@ -16237,7 +16237,7 @@
         6991.75,
         7215.06,
         7494.25,
-        7306.0
+        7315.5
       ]
     },
     {
@@ -16246,16 +16246,16 @@
       "category": "Futures",
       "region": "États-Unis",
       "unit": "pts",
-      "price": 27471.0,
-      "chg1d": -1.25,
-      "chg1w": -2.39,
-      "chg1m": -0.33,
+      "price": 27493.25,
+      "chg1d": -1.17,
+      "chg1w": -2.31,
+      "chg1m": -0.25,
       "chgYtd": null,
       "low52w": 23139.75,
       "high52w": 31483.25,
-      "pos52w": 51.9,
-      "sma200": 28491.75,
-      "distSma200": -3.58,
+      "pos52w": 52.2,
+      "sma200": 28491.86,
+      "distSma200": -3.5,
       "trend": "Baissière",
       "sparkline": [
         31061.75,
@@ -16273,7 +16273,7 @@
         25987.25,
         27370.68,
         28272.5,
-        27471.0
+        27493.25
       ]
     },
     {
@@ -16354,16 +16354,16 @@
       "category": "Futures",
       "region": "Japon",
       "unit": "pts",
-      "price": 60305.0,
-      "chg1d": -0.73,
-      "chg1w": -1.42,
-      "chg1m": -1.47,
-      "chgYtd": 17.82,
-      "low52w": 50575.0,
+      "price": 60230.0,
+      "chg1d": -0.86,
+      "chg1w": -1.54,
+      "chg1m": -1.59,
+      "chgYtd": null,
+      "low52w": 51100.0,
       "high52w": 73205.0,
-      "pos52w": 43.0,
-      "sma200": 63181.35,
-      "distSma200": -4.55,
+      "pos52w": 41.3,
+      "sma200": 63180.97,
+      "distSma200": -4.67,
       "trend": "Baissière",
       "sparkline": [
         69935.0,
@@ -16381,7 +16381,7 @@
         58320.0,
         61550.0,
         61040.0,
-        60305.0
+        60230.0
       ]
     },
     {
@@ -16390,16 +16390,16 @@
       "category": "Matières premières",
       "region": "Métaux précieux",
       "unit": "$/oz",
-      "price": 3588.9,
-      "chg1d": 1.56,
-      "chg1w": -0.82,
-      "chg1m": -1.07,
+      "price": 3596.7,
+      "chg1d": 1.79,
+      "chg1w": -0.61,
+      "chg1m": -0.85,
       "chgYtd": null,
       "low52w": 3515.4,
       "high52w": 5318.4,
-      "pos52w": 4.1,
-      "sma200": 4251.12,
-      "distSma200": -15.58,
+      "pos52w": 4.5,
+      "sma200": 4251.16,
+      "distSma200": -15.39,
       "trend": "Baissière",
       "sparkline": [
         4162.3,
@@ -16417,7 +16417,7 @@
         3689.6,
         3677.9,
         3646.7,
-        3588.9
+        3596.7
       ]
     },
     {
@@ -16426,16 +16426,16 @@
       "category": "Matières premières",
       "region": "Métaux précieux",
       "unit": "$/oz",
-      "price": 42.54,
-      "chg1d": 5.63,
-      "chg1w": 2.6,
-      "chg1m": -0.6,
+      "price": 42.44,
+      "chg1d": 5.38,
+      "chg1w": 2.37,
+      "chg1m": -0.83,
       "chgYtd": null,
       "low52w": 40.05,
       "high52w": 115.08,
-      "pos52w": 3.3,
+      "pos52w": 3.2,
       "sma200": 62.11,
-      "distSma200": -31.51,
+      "distSma200": -31.67,
       "trend": "Baissière",
       "sparkline": [
         59.98,
@@ -16453,7 +16453,7 @@
         41.73,
         42.75,
         42.42,
-        42.54
+        42.44
       ]
     },
     {
@@ -16462,16 +16462,16 @@
       "category": "Matières premières",
       "region": "Énergie",
       "unit": "$/bbl",
-      "price": 90.26,
-      "chg1d": 3.71,
-      "chg1w": -0.43,
-      "chg1m": -4.78,
+      "price": 90.33,
+      "chg1d": 3.79,
+      "chg1w": -0.35,
+      "chg1m": -4.71,
       "chgYtd": null,
       "low52w": 59.96,
       "high52w": 118.35,
-      "pos52w": 51.9,
+      "pos52w": 52.0,
       "sma200": 96.05,
-      "distSma200": -6.03,
+      "distSma200": -5.96,
       "trend": "Baissière",
       "sparkline": [
         102.25,
@@ -16489,7 +16489,7 @@
         84.78,
         90.02,
         90.8,
-        90.26
+        90.33
       ]
     },
     {
@@ -16498,16 +16498,16 @@
       "category": "Matières premières",
       "region": "Énergie",
       "unit": "$/bbl",
-      "price": 80.64,
-      "chg1d": 5.61,
-      "chg1w": -0.8,
-      "chg1m": -6.68,
+      "price": 80.87,
+      "chg1d": 5.91,
+      "chg1w": -0.52,
+      "chg1m": -6.41,
       "chgYtd": null,
       "low52w": 55.99,
       "high52w": 112.95,
-      "pos52w": 43.3,
-      "sma200": 89.2,
-      "distSma200": -9.6,
+      "pos52w": 43.7,
+      "sma200": 89.21,
+      "distSma200": -9.34,
       "trend": "Baissière",
       "sparkline": [
         91.11,
@@ -16525,7 +16525,7 @@
         77.52,
         81.25,
         80.93,
-        80.64
+        80.87
       ]
     },
     {
@@ -16534,16 +16534,16 @@
       "category": "Matières premières",
       "region": "Métaux ind.",
       "unit": "$/lb",
-      "price": 6.03,
-      "chg1d": 10.92,
-      "chg1w": 11.37,
-      "chg1m": 9.48,
+      "price": 5.98,
+      "chg1d": 10.11,
+      "chg1w": 10.54,
+      "chg1m": 8.68,
       "chgYtd": null,
       "low52w": 5.22,
       "high52w": 6.8,
-      "pos52w": 50.8,
+      "pos52w": 48.0,
       "sma200": 6.17,
-      "distSma200": -2.39,
+      "distSma200": -3.11,
       "trend": "Baissière",
       "sparkline": [
         6.49,
@@ -16561,7 +16561,7 @@
         5.24,
         5.38,
         5.45,
-        6.03
+        5.98
       ]
     },
     {
@@ -16570,16 +16570,16 @@
       "category": "Matières premières",
       "region": "Énergie",
       "unit": "$/MMBtu",
-      "price": 2.7,
-      "chg1d": -1.86,
-      "chg1w": -23.88,
-      "chg1m": -22.61,
+      "price": 2.69,
+      "chg1d": -2.15,
+      "chg1w": -24.1,
+      "chg1m": -22.84,
       "chgYtd": null,
       "low52w": 2.52,
       "high52w": 7.46,
-      "pos52w": 3.5,
+      "pos52w": 3.4,
       "sma200": 3.02,
-      "distSma200": -10.76,
+      "distSma200": -11.03,
       "trend": "Baissière",
       "sparkline": [
         3.04,
@@ -16597,7 +16597,7 @@
         3.94,
         3.57,
         3.44,
-        2.7
+        2.69
       ]
     }
   ],
